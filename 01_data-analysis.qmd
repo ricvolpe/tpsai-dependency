@@ -292,7 +292,7 @@ ggplot(freq_cor, aes(frequency, r, colour = TPSAI, group = TPSAI)) +
 
 # RQ2
 
-How do usage patterns and trusting attitudes relate to problematic use?
+**RQ2:** How do usage patterns and trusting attitudes relate to problematic use?
 
 ## Usage patterns
 
@@ -550,3 +550,33 @@ use_patterns_plot(c("AIAS_close", "AIAS_subst", "AIAS_norm"),
 ```{r}
 clusters_violin_plot(c("AIAS_close", "AIAS_subst", "AIAS_norm"), "AIAS")
 ```
+
+# Qualitative analysis
+
+## User typology
+
+How to cluster or classify users for qualitative interviews?
+
+**Options**
+
+- 2 TiPSai clusters
+
+- 4 Usage patterns variables (=280 unique combinations)
+
+  - 7 frequency levels
+
+  - 4 history lengths
+
+  - 5 typical durations
+
+  - 2 use orientations
+
+- 2 Dependency scales (= 5 factors)
+
+  - 3 GAID factors
+
+  - 2 CAID factors
+
+- 1 Attachment scale
+
+  - 3 AIAS factors
