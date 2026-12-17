@@ -161,7 +161,21 @@ data <- raw_data |>
 
 # RQ1
 
-What is the relationships between distrust and problematic use?
+**RQ1:** What is the association between distrust and problematic use?
+
+**Sub-RQs**
+
+- Is distrust at all associated with problematic use?
+
+- If so, negatively or positively?
+
+**Rationale**
+
+1.  If distrust is negatively associated with problematic use, then fostering appropriate distrust through disclaimers and warnings could lessen or prevent problematic use.
+
+2.  If distrust is not at all associated with problematic use, then situational causes of problematic use (e.g., vulnerability, loneliness) may need more investigation.
+
+3.  If distrust is positively associated with problematic use, then this is quite a puzzling result that would need further investigation.
 
 **Dimensions of Distrust**
 
